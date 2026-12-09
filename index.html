@@ -8,6 +8,8 @@
   <meta property="og:title" content="Dr. Ricardo Almeida — Advocacia">
   <meta property="og:description" content="Atendimento jurídico com clareza e proximidade. Fale no WhatsApp e agende sua consulta.">
   <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1a2a3a">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -64,8 +66,9 @@
               <option>Outro assunto</option>
             </select>
             <label for="mensagem">O que aconteceu? (resumo)</label>
-            <textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte em poucas palavras" required></textarea>
+            <textarea id="mensagem" name="mensagem" rows="3" maxlength="500" placeholder="Conte em poucas palavras" required></textarea>
             <button class="btn btn-primary btn-block" type="submit">Enviar pelo WhatsApp</button>
+            <p class="form-privacy">Seus dados ficam em sigilo, conforme o Código de Ética da OAB.</p>
             <p class="form-note" id="formNote" role="status"></p>
           </form>
         </div>
@@ -199,7 +202,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p><strong>Dr. Ricardo Almeida — Advocacia</strong> — Projeto de portfólio. Advogado fictício, criado para demonstração. OAB/SP 123.456 é um número de exemplo.</p>
+      <p><strong>Dr. Ricardo Almeida — Advocacia</strong> — Projeto de portfólio. Advogado fictício, criado para demonstração. OAB/SP 123.456 é um número de exemplo; nomes, depoimentos e estatísticas são ilustrativos.</p>
       <p>Feito com HTML, CSS e JavaScript — sem frameworks.</p>
     </div>
   </footer>

@@ -1,6 +1,8 @@
 # Landing Page — Advocacia
 
-Landing page responsiva para um advogado fictício, criada como projeto de portfólio.
+> **Projeto fictício de portfólio.** O Dr. Ricardo Almeida não existe: nome, OAB, depoimentos, estatísticas, endereço e número de WhatsApp são ilustrativos, criados apenas para demonstrar a página.
+
+Landing page responsiva para um advogado fictício.
 
 ## O que a página tem
 
@@ -9,7 +11,7 @@ Landing page responsiva para um advogado fictício, criada como projeto de portf
 - Áreas de atuação: Direito Civil, Trabalhista e de Família
 - Como funciona em 3 passos, depoimentos e dúvidas frequentes
 - Botão flutuante de WhatsApp
-- Layout mobile-first, responsivo, com SEO básico (title, description e Open Graph)
+- Layout mobile-first, responsivo, com SEO básico (title, description e Open Graph), favicon e theme-color
 - Design sóbrio e moderno, em azul-marinho e dourado
 
 ## Tecnologias
@@ -28,9 +30,9 @@ python3 -m http.server 8000
 
 Depois acesse `http://localhost:8000`.
 
-## Observação
+## Para usar com um advogado real
 
-Advogado fictício, criado apenas para demonstração. O número de WhatsApp e o número da OAB são exemplos — troque pelos dados reais antes de usar em produção.
+Troque antes de publicar: nome, número da OAB (`123.456` é um exemplo), número de WhatsApp (`5511999999999` é um exemplo), endereço e horários.
 
 ---
 

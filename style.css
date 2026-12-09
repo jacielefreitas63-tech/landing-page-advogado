@@ -102,6 +102,7 @@ a { color: var(--navy); }
   font: inherit; background: #fff; resize: vertical;
 }
 .form-note { font-size: .9rem; color: var(--navy); margin: 10px 0 0; min-height: 1.2em; }
+.form-privacy { font-size: .85rem; color: var(--muted); margin: 8px 0 0; }
 
 .section { padding: 64px 0; }
 .section-alt { background: var(--alt); }
