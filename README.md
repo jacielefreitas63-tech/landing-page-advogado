@@ -1,4 +1,8 @@
 # Landing Page — Advocacia
+> **Demonstração ao vivo:** [https://jacielefreitas63-tech.github.io/landing-page-advogado/](https://jacielefreitas63-tech.github.io/landing-page-advogado/)
+>
+> ![Print do projeto](screenshot.svg)
+
 
 > **Projeto fictício de portfólio.** O Dr. Ricardo Almeida não existe: nome, OAB, depoimentos, estatísticas, endereço e número de WhatsApp são ilustrativos, criados apenas para demonstrar a página.
 
